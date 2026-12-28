@@ -1,0 +1,150 @@
+[INFO]: 🎯  Checking for the Wasm target...
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 0.06s
+[INFO]: ⬇️  Installing wasm-bindgen...
+    Finished `test` profile [unoptimized + debuginfo] target(s) in 0.06s
+     Running unittests src/lib.rs (target/wasm32-unknown-unknown/debug/deps/chatlyy_crypto_wasm-bb910e4fa95a770c.wasm)
+no tests to run!
+     Running tests/browser_api.rs (target/wasm32-unknown-unknown/debug/deps/browser_api-7cd82ab64983fc83.wasm)
+Running headless tests in Firefox on `http://127.0.0.1:33245/`
+Try find `webdriver.json` for configure browser's capabilities:
+Not found
+Loading Wasm module...
+
+running 5 tests
+test randomness_comes_from_crypto_get_random_values ... ok
+test provisioning_results_have_the_documented_shape_and_no_private_key ... ok
+test full_lifecycle_through_the_js_api ... ok
+test constants_are_exposed ... ok
+test bad_arguments_reject_with_structured_errors ... ok
+
+test result: ok. 5 passed; 0 failed; 0 ignored; 0 filtered out; finished in 1.15s
+
+     Running tests/cert_extension.rs (target/wasm32-unknown-unknown/debug/deps/cert_extension-fc73982460cf2dd3.wasm)
+Running headless tests in Firefox on `http://127.0.0.1:35005/`
+Try find `webdriver.json` for configure browser's capabilities:
+Not found
+Loading Wasm module...
+
+running 7 tests
+test openmls_refuses_duplicate_extensions_and_so_does_the_validator ... ok
+test key_packages_carry_the_extension_inside_the_signed_leaf ... ok
+test gate_3_rejects_commits_that_add_or_update_to_a_badly_certified_leaf ... ok
+test gate_2_rejects_a_welcome_containing_a_badly_certified_member ... ok
+test gate_1_rejects_missing_wrong_version_and_wrong_length_extensions ... ok
+test extension_propagates_through_welcome_add_and_update_commits ... ok
+test credential_must_be_the_exact_canonical_json ... ok
+
+test result: ok. 7 passed; 0 failed; 0 ignored; 0 filtered out; finished in 3.35s
+
+     Running tests/config.rs (target/wasm32-unknown-unknown/debug/deps/config-3c8ca275ab093fb9.wasm)
+Running headless tests in Firefox on `http://127.0.0.1:37343/`
+Try find `webdriver.json` for configure browser's capabilities:
+Not found
+Loading Wasm module...
+
+running 4 tests
+test past_epochs_n_minus_5_decrypts_and_n_minus_6_fails ... ok
+test padding_is_128_bytes ... ok
+test out_of_order_window_of_10_and_replay_rejection ... ok
+test forward_distance_is_capped_at_1000 ... ok
+
+test result: ok. 4 passed; 0 failed; 0 ignored; 0 filtered out; finished in 5.30s
+
+     Running tests/csprng.rs (target/wasm32-unknown-unknown/debug/deps/csprng-85b2764361a68206.wasm)
+Running headless tests in Firefox on `http://127.0.0.1:35163/`
+Try find `webdriver.json` for configure browser's capabilities:
+Not found
+Loading Wasm module...
+
+running 3 tests
+test key_packages_are_non_zero_and_unique ... ok
+test device_keys_are_non_zero_and_unique ... ok
+test ciphertexts_and_commits_are_randomised ... ok
+
+test result: ok. 3 passed; 0 failed; 0 ignored; 0 filtered out; finished in 1.89s
+
+     Running tests/errors.rs (target/wasm32-unknown-unknown/debug/deps/errors-a2bb965ff466b702.wasm)
+Running headless tests in Firefox on `http://127.0.0.1:41395/`
+Try find `webdriver.json` for configure browser's capabilities:
+Not found
+Loading Wasm module...
+
+running 6 tests
+test wrong_message_kinds_are_rejected ... ok
+test wrong_conv_id_is_rejected ... ok
+test tampered_welcome_is_rejected ... ok
+test oversized_inputs_are_rejected_before_parsing ... ok
+test garbage_state_blobs_never_panic ... ok
+test corrupted_and_truncated_ciphertexts_are_rejected ... ok
+
+test result: ok. 6 passed; 0 failed; 0 ignored; 0 filtered out; finished in 4.89s
+
+     Running tests/key_binding.rs (target/wasm32-unknown-unknown/debug/deps/key_binding-0e39774fe57d8ab3.wasm)
+Running headless tests in Firefox on `http://127.0.0.1:46143/`
+Try find `webdriver.json` for configure browser's capabilities:
+Not found
+Loading Wasm module...
+
+running 8 tests
+test the_stolen_certificate_is_genuine ... ok
+test gate_4_application_rejects_a_transplanted_sender_leaf ... ok
+test gate_4_application_checks_the_sender_against_the_pinned_master_key ... ok
+test gate_3_commit_rejects_an_update_path_leaf_with_a_swapped_key ... ok
+test gate_3_commit_rejects_an_added_transplanted_leaf ... ok
+test gate_2_join_from_welcome_rejects_a_transplanted_member ... ok
+test gate_2_checks_every_member_not_just_the_inviter ... ok
+test gate_1_add_members_rejects_a_transplanted_certificate ... ok
+
+test result: ok. 8 passed; 0 failed; 0 ignored; 0 filtered out; finished in 0.98s
+
+     Running tests/lifecycle.rs (target/wasm32-unknown-unknown/debug/deps/lifecycle-192e3650632d9a06.wasm)
+Running headless tests in Firefox on `http://127.0.0.1:33931/`
+Try find `webdriver.json` for configure browser's capabilities:
+Not found
+Loading Wasm module...
+
+running 2 tests
+test three_devices_add_encrypt_decrypt_remove ... ok
+test a_device_id_cannot_appear_twice_in_one_group ... ok
+
+test result: ok. 2 passed; 0 failed; 0 ignored; 0 filtered out; finished in 1.23s
+
+     Running tests/pending_commit.rs (target/wasm32-unknown-unknown/debug/deps/pending_commit-1c7063d5262e8274.wasm)
+Running headless tests in Firefox on `http://127.0.0.1:41551/`
+Try find `webdriver.json` for configure browser's capabilities:
+Not found
+Loading Wasm module...
+
+running 4 tests
+test staged_commit_survives_a_crash_and_can_be_merged ... ok
+test remote_commit_supersedes_a_staged_local_commit ... ok
+test rejected_commit_is_cleared_then_competing_commit_then_retry ... ok
+test group_state_import_fails_closed ... ok
+
+test result: ok. 4 passed; 0 failed; 0 ignored; 0 filtered out; finished in 1.28s
+
+     Running tests/provisioning.rs (target/wasm32-unknown-unknown/debug/deps/provisioning-d71c3bfd7e507b24.wasm)
+Running headless tests in Firefox on `http://127.0.0.1:46235/`
+Try find `webdriver.json` for configure browser's capabilities:
+Not found
+Loading Wasm module...
+
+running 9 tests
+test trusted_master_keys_are_validated ... ok
+test prepare_then_sign_then_finalize ... ok
+test pending_slot_survives_an_identity_round_trip ... ok
+test no_api_result_contains_the_private_key ... ok
+test malformed_provisioning_inputs_are_rejected ... ok
+test identity_state_round_trip_keeps_keys_and_key_packages ... ok
+test identity_import_fails_closed ... ok
+test finalize_needs_a_pinned_master_key_for_the_uid ... ok
+test bad_signatures_are_rejected_and_leave_the_active_device_alone ... ok
+
+test result: ok. 9 passed; 0 failed; 0 ignored; 0 filtered out; finished in 1.04s
+
+   Doc-tests chatlyy_crypto_wasm
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
