@@ -1,0 +1,37 @@
+/* tslint:disable */
+/* eslint-disable */
+export const memory: WebAssembly.Memory;
+export const __wbg_cryptoengine_free: (a: number, b: number) => void;
+export const certSignatureExtensionType: () => number;
+export const ciphersuite: () => [number, number];
+export const cryptoengine_addMembers: (a: number, b: any, c: any) => any;
+export const cryptoengine_certSignatureExtensionType: (a: number) => number;
+export const cryptoengine_ciphersuite: (a: number) => [number, number];
+export const cryptoengine_clearPendingCommit: (a: number, b: any) => any;
+export const cryptoengine_createGroup: (a: number, b: any) => any;
+export const cryptoengine_encrypt: (a: number, b: any, c: any) => any;
+export const cryptoengine_exportDeviceIdentityState: (a: number) => any;
+export const cryptoengine_exportState: (a: number, b: any) => any;
+export const cryptoengine_finalizeDevice: (a: number, b: any) => any;
+export const cryptoengine_generateKeyPackages: (a: number, b: number) => any;
+export const cryptoengine_hasPendingCommit: (a: number, b: any) => any;
+export const cryptoengine_importDeviceIdentityState: (a: number, b: any) => any;
+export const cryptoengine_importState: (a: number, b: any) => any;
+export const cryptoengine_joinFromWelcome: (a: number, b: any) => any;
+export const cryptoengine_listMembers: (a: number, b: any) => any;
+export const cryptoengine_mergePendingCommit: (a: number, b: any) => any;
+export const cryptoengine_new: () => number;
+export const cryptoengine_pendingCommit: (a: number, b: any) => any;
+export const cryptoengine_prepareDevice: (a: number, b: any, c: any, d: any) => any;
+export const cryptoengine_process: (a: number, b: any, c: any) => any;
+export const cryptoengine_removeMembers: (a: number, b: any, c: any) => any;
+export const cryptoengine_selfUpdate: (a: number, b: any) => any;
+export const cryptoengine_setTrustedMasterKeys: (a: number, b: any) => [number, number];
+export const __wbindgen_malloc: (a: number, b: number) => number;
+export const __wbindgen_realloc: (a: number, b: number, c: number, d: number) => number;
+export const __wbindgen_free: (a: number, b: number, c: number) => void;
+export const __wbindgen_exn_store: (a: number) => void;
+export const __externref_table_alloc: () => number;
+export const __wbindgen_externrefs: WebAssembly.Table;
+export const __externref_table_dealloc: (a: number) => void;
+export const __wbindgen_start: () => void;
