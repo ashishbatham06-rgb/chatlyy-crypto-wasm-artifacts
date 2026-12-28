@@ -1,0 +1,20 @@
+Resolved versions (from Cargo.lock)
+  openmls = 0.10.0
+  openmls_traits = 0.7.0
+  openmls_rust_crypto = 0.7.0
+  openmls_basic_credential = 0.7.0
+  openmls_memory_storage = 0.7.0
+  getrandom = 0.4.4
+  wasm-bindgen = 0.2.131
+  js-sys = 0.3.108
+  ed25519-dalek = 3.0.0
+  sha2 = 0.11.3
+  zeroize = 1.9.2
+  serde = 1.0.230
+  serde_json = 1.0.157
+  tls_codec = 0.5.0
+  hpke-rs = 0.8.3
+  rand_chacha = 0.10.1
+  web-time = 1.1.0
+
+Version check passed.
