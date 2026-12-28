@@ -1,0 +1,17 @@
+{
+  "name": "chatlyy-crypto-wasm",
+  "type": "module",
+  "description": "Chatlyy Messenger end-to-end encryption engine: OpenMLS 0.10.0 (RFC 9420) compiled to WebAssembly.",
+  "version": "0.1.0",
+  "license": "UNLICENSED",
+  "files": [
+    "chatlyy_crypto_wasm_bg.wasm",
+    "chatlyy_crypto_wasm.js",
+    "chatlyy_crypto_wasm.d.ts"
+  ],
+  "main": "chatlyy_crypto_wasm.js",
+  "types": "chatlyy_crypto_wasm.d.ts",
+  "sideEffects": [
+    "./snippets/*"
+  ]
+}
